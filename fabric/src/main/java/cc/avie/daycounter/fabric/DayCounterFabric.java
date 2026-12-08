@@ -17,7 +17,7 @@ public class DayCounterFabric implements ClientModInitializer {
         KeyMappingHelper.registerKeyMapping(KeyBindings.TOGGLE_HUD);
         DayCounterClient.init(DayCounterClient.MOD_ID);
 
-        HudElementRegistry.addLast(DayCounterClient.id("day_hud"), (graphics, deltaTracker) -> HUD.render(graphics));
+        HudElementRegistry.addLast(DayCounterClient.id("day_hud"), HUD::render);
 
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) ->
             dispatcher.register(DayCounterClient.<FabricClientCommandSource>command(FabricClientCommandSource::sendFeedback)));
