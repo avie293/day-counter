@@ -24,7 +24,7 @@ public class DayCounterNeoForge {
 
         modBus.addListener(RegisterKeyMappingsEvent.class, event -> event.register(KeyBindings.TOGGLE_HUD));
         modBus.addListener(RegisterGuiLayersEvent.class, event ->
-            event.registerAboveAll(DayCounterClient.id("day_hud"), (graphics, deltaTracker) -> HUD.render(graphics)));
+            event.registerAboveAll(DayCounterClient.id("day_hud"), HUD::render));
 
         NeoForge.EVENT_BUS.addListener(RegisterClientCommandsEvent.class, event ->
             event.getDispatcher().register(DayCounterClient.<CommandSourceStack>command(CommandSourceStack::sendSystemMessage)));
