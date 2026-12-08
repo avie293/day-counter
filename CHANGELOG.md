@@ -8,6 +8,7 @@
 
 ### Changed
 - Updated to Minecraft 26.4
+- Updated to TabbyLib 3, TabbyLib 3.0.0 or newer is now required
 
 ## 2.0.0 - 2026-11-09
 
